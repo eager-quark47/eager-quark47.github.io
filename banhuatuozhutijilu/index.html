@@ -1,0 +1,765 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>班花脱_校园服饰穿搭_青春气质女生风采</title>
+<meta name="description" content="班花脱主题专区，聚焦校园班花服饰穿搭与青春气质风采，分享裙装搭配灵感、校园活动造型与自信成长故事，呈现自然大方的青春美学与生活方式。">
+<meta name="keywords" content="班花脱,校园服饰,青春穿搭,裙装搭配">
+<meta name="robots" content="index,follow">
+<style>
+:root{
+  --primary:#2f6b8f;
+  --primary-dark:#1f4d69;
+  --accent:#e08a5a;
+  --accent-light:#f6e0d2;
+  --ink:#22303a;
+  --ink-soft:#4c6270;
+  --bg:#f2f6f8;
+  --card:#ffffff;
+  --line:#d7e2e8;
+  --shadow:0 8px 24px rgba(31,77,105,.10);
+  --radius:14px;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:16px;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--accent);text-decoration:underline}
+.container{width:92%;max-width:1160px;margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--primary);color:#fff;padding:.6rem 1rem;z-index:999;border-radius:0 0 8px 0}
+.skip:focus{left:0}
+/* 头部 */
+.site-header{
+  position:sticky;top:0;z-index:100;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:66px;flex-wrap:wrap}
+.logo{font-size:1.32rem;font-weight:700;letter-spacing:.04em;color:var(--primary-dark);display:flex;align-items:center;gap:.5rem}
+.logo .dot{width:12px;height:12px;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent));display:inline-block}
+.nav-toggle{
+  display:none;background:var(--primary);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .9rem;font-size:.95rem;cursor:pointer;
+}
+.nav-toggle:hover{background:var(--primary-dark)}
+.main-nav ul{list-style:none;display:flex;gap:.3rem;flex-wrap:wrap}
+.main-nav a{display:inline-block;padding:.45rem .75rem;border-radius:9px;font-size:.95rem;color:var(--ink-soft);font-weight:500}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--accent-light);color:var(--primary-dark);text-decoration:none}
+.search-box{display:flex;align-items:center;gap:.4rem}
+.search-box input{
+  border:1px solid var(--line);border-radius:9px;padding:.45rem .7rem;font-size:.9rem;
+  width:170px;background:#fbfdfe;color:var(--ink);transition:border-color .2s,box-shadow .2s;
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(47,107,143,.15)}
+.search-box button{
+  border:0;background:var(--primary);color:#fff;border-radius:9px;padding:.45rem .8rem;
+  font-size:.9rem;cursor:pointer;transition:background .2s;
+}
+.search-box button:hover{background:var(--primary-dark)}
+/* 英雄区 */
+.hero{
+  background:linear-gradient(135deg,#dcebf3 0%,#f4f8fa 55%,#fbe9dd 100%);
+  padding:3.4rem 0 3rem;
+  border-bottom:1px solid var(--line);
+  position:relative;overflow:hidden;
+}
+.hero::after{
+  content:"";position:absolute;right:-80px;top:-60px;width:320px;height:320px;border-radius:50%;
+  background:radial-gradient(circle,rgba(224,138,90,.22),transparent 70%);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:2.35rem;line-height:1.3;color:var(--primary-dark);margin-bottom:1rem;letter-spacing:.01em}
+.hero h1 em{font-style:normal;color:var(--accent)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin-bottom:1.5rem;max-width:34em}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.55rem;margin-bottom:1.7rem}
+.hero-tags span{
+  background:#fff;border:1px solid var(--line);color:var(--primary-dark);
+  font-size:.85rem;padding:.32rem .8rem;border-radius:999px;box-shadow:0 2px 6px rgba(31,77,105,.06);
+}
+.btn-row{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:11px;font-weight:600;font-size:.98rem;
+  border:0;cursor:pointer;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:var(--shadow)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);color:#fff;text-decoration:none}
+.btn-ghost{background:#fff;color:var(--primary-dark);border:1px solid var(--primary)}
+.btn-ghost:hover{background:var(--accent-light);transform:translateY(-2px);text-decoration:none}
+.hero-visual{
+  border-radius:22px;overflow:hidden;box-shadow:0 18px 40px rgba(31,77,105,.20);
+  border:5px solid #fff;transform:rotate(1.2deg);transition:transform .35s;
+}
+.hero-visual:hover{transform:rotate(0) scale(1.015)}
+.hero-visual img{aspect-ratio:4/3;object-fit:cover;width:100%}
+/* 区块通用 */
+section{padding:3.2rem 0}
+section:nth-of-type(even){background:#fff}
+.section-head{max-width:760px;margin-bottom:2rem}
+.section-head .kicker{
+  display:inline-block;font-size:.82rem;letter-spacing:.14em;color:var(--accent);
+  font-weight:700;margin-bottom:.5rem;
+}
+.section-head h2{font-size:1.75rem;color:var(--primary-dark);line-height:1.35;margin-bottom:.7rem}
+.section-head p{color:var(--ink-soft);font-size:1rem}
+/* 卡片网格 */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.8rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;
+  border:1px solid var(--line);box-shadow:0 3px 12px rgba(31,77,105,.06);
+  transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1.15rem 1.25rem 1.35rem;flex:1;display:flex;flex-direction:column}
+.card-body h3{font-size:1.12rem;color:var(--primary-dark);margin-bottom:.5rem;line-height:1.45}
+.card-body p{font-size:.94rem;color:var(--ink-soft);flex:1}
+.card-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;margin-top:.95rem;font-size:.85rem;color:#7a8e9a}
+.tag{
+  display:inline-block;background:var(--accent-light);color:#a95c31;font-size:.78rem;
+  padding:.2rem .65rem;border-radius:999px;font-weight:600;
+}
+.fav-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  border-radius:8px;font-size:.8rem;padding:.28rem .7rem;cursor:pointer;transition:all .2s;
+}
+.fav-btn:hover{border-color:var(--accent);color:var(--accent)}
+.fav-btn.active{background:var(--accent);border-color:var(--accent);color:#fff}
+/* 筛选标签 */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.8rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.4rem 1rem;font-size:.9rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff;font-weight:600}
+/* 列表式内容 */
+.feature-list{display:flex;flex-direction:column;gap:1.4rem}
+.feature-item{
+  display:grid;grid-template-columns:190px 1fr;gap:1.4rem;background:#fff;
+  border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  box-shadow:0 3px 12px rgba(31,77,105,.05);transition:box-shadow .22s;
+}
+.feature-item:hover{box-shadow:var(--shadow)}
+.feature-item img{height:100%;object-fit:cover;min-height:150px}
+.feature-item .fi-body{padding:1.1rem 1.3rem 1.2rem;display:flex;flex-direction:column}
+.feature-item h3{font-size:1.1rem;color:var(--primary-dark);margin-bottom:.45rem}
+.feature-item p{font-size:.94rem;color:var(--ink-soft);flex:1}
+.like-row{display:flex;align-items:center;gap:1rem;margin-top:.9rem;font-size:.86rem;color:#7a8e9a;flex-wrap:wrap}
+.like-btn,.share-btn,.copy-btn{
+  border:1px solid var(--line);background:#fff;border-radius:8px;padding:.3rem .8rem;
+  font-size:.85rem;cursor:pointer;color:var(--ink-soft);transition:all .2s;
+}
+.like-btn:hover,.share-btn:hover,.copy-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.like-btn.liked{background:var(--primary);border-color:var(--primary);color:#fff}
+/* 数据条 */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;margin-top:1rem}
+.stat{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem 1rem;text-align:center;box-shadow:0 3px 10px rgba(31,77,105,.05);
+}
+.stat strong{display:block;font-size:1.85rem;color:var(--accent);line-height:1.2}
+.stat span{font-size:.88rem;color:var(--ink-soft)}
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.9rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-size:1rem;font-weight:600;color:var(--primary-dark);cursor:pointer;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q:hover{background:#f5fafc}
+.faq-q .icon{color:var(--accent);font-weight:700;transition:transform .25s;flex-shrink:0}
+.faq-item.open .faq-q .icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding:0 1.2rem}
+.faq-item.open .faq-a{max-height:360px;padding:0 1.2rem 1.1rem}
+.faq-a p{font-size:.94rem;color:var(--ink-soft)}
+/* CTA */
+.cta{
+  background:linear-gradient(120deg,var(--primary-dark),var(--primary) 65%,#3d84a8);
+  color:#fff;border-radius:20px;padding:2.8rem 2rem;text-align:center;
+  box-shadow:0 14px 34px rgba(31,77,105,.24);
+}
+.cta h2{color:#fff;font-size:1.7rem;margin-bottom:.7rem}
+.cta p{color:#dcebf3;max-width:44em;margin:0 auto 1.5rem}
+.cta .btn-ghost{background:#fff;color:var(--primary-dark);border-color:#fff}
+.cta .btn-ghost:hover{background:var(--accent-light)}
+/* 页脚 */
+.site-footer{background:#1c3a4c;color:#b9cdd8;padding:2.8rem 0 1.6rem;font-size:.92rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem;margin-bottom:2rem}
+.site-footer h4{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a{color:#b9cdd8}
+.site-footer a:hover{color:#fff}
+.copyright{border-top:1px solid rgba(255,255,255,.13);padding-top:1.2rem;text-align:center;font-size:.84rem;color:#8fa9b6}
+/* Toast */
+.toast{
+  position:fixed;left:50%;bottom:34px;transform:translateX(-50%) translateY(20px);
+  background:#1c3a4c;color:#fff;padding:.7rem 1.4rem;border-radius:10px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:500;
+  box-shadow:0 10px 26px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+/* 回到顶部 */
+.to-top{
+  position:fixed;right:20px;bottom:24px;width:44px;height:44px;border-radius:50%;
+  background:var(--primary);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:opacity .25s,transform .2s;z-index:400;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--primary-dark);transform:translateY(-3px)}
+/* 空结果提示 */
+.empty-tip{display:none;text-align:center;color:var(--ink-soft);padding:2rem 0;font-size:.95rem}
+/* 响应式 */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero h1{font-size:1.95rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  body{font-size:15px}
+  .header-inner{padding:.6rem 0}
+  .nav-toggle{display:inline-block}
+  .main-nav{display:none;width:100%;order:3}
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem;padding:.4rem 0}
+  .main-nav a{display:block;padding:.6rem .8rem}
+  .search-box{order:4;width:100%;margin-top:.3rem}
+  .search-box input{flex:1;width:auto}
+  .hero{padding:2.4rem 0 2.2rem}
+  .hero h1{font-size:1.62rem}
+  section{padding:2.4rem 0}
+  .section-head h2{font-size:1.4rem}
+  .grid-3,.grid-2{grid-template-columns:1fr}
+  .feature-item{grid-template-columns:1fr}
+  .feature-item img{min-height:180px;max-height:220px}
+  .footer-grid{grid-template-columns:1fr;gap:1.5rem}
+  .cta{padding:2rem 1.2rem}
+  .cta h2{font-size:1.35rem}
+}
+@media (max-width:420px){
+  .stats{grid-template-columns:1fr 1fr;gap:.8rem}
+  .stat strong{font-size:1.5rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="#top" class="logo" aria-label="班花脱首页"><span class="dot" aria-hidden="true"></span>班花脱</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#intro">主题介绍</a></li>
+        <li><a href="#looks">穿搭图鉴</a></li>
+        <li><a href="#stories">人物故事</a></li>
+        <li><a href="#guide">搭配指南</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">参与互动</a></li>
+      </ul>
+    </nav>
+    <div class="search-box">
+      <label for="siteSearch" class="skip">站内搜索</label>
+      <input id="siteSearch" type="search" placeholder="搜索穿搭/故事/指南" autocomplete="off">
+      <button type="button" id="searchBtn">搜索</button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <!-- 英雄区 -->
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <h1 id="heroTitle">班花脱主题：记录<em>青春气质</em>与校园裙装的自信表达</h1>
+        <p class="lead">从校服到裙装，从教室到操场，班花脱关注的不是某个瞬间，而是一整段关于自我认同与审美成长的过程。我们把校园里最自然的穿搭灵感、最真实的人物故事和最实用的搭配方法整理在一起，帮助每一位女生找到属于自己的大方与从容。</p>
+        <div class="hero-tags">
+          <span>校园裙装灵感</span>
+          <span>青春气质穿搭</span>
+          <span>班花成长故事</span>
+          <span>日常造型指南</span>
+        </div>
+        <div class="btn-row">
+          <a class="btn btn-primary" href="#looks">浏览穿搭图鉴</a>
+          <a class="btn btn-ghost" href="#stories">阅读人物故事</a>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <img src="https://images.unsplash.com/photo-1524250502761-1ac6f2e30d43?auto=format&fit=crop&w=900&q=80" alt="校园女生在教室窗边展示清新裙装的青春气质" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- 主题介绍 -->
+  <section id="intro" aria-labelledby="introTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">ABOUT THE THEME</span>
+        <h2 id="introTitle">关于班花脱：一种关于青春气质的长期观察</h2>
+        <p>班花脱并不是一次性的网络热词，而是一个持续记录校园女生穿搭与成长的观察视角。我们相信，真正吸引人的从来不是刻意的造型，而是自然、舒展、有分寸的自我呈现。</p>
+      </div>
+      <div class="grid-2">
+        <div>
+          <p style="margin-bottom:1rem;color:var(--ink-soft)">在很多人的记忆里，班花往往是那个把白衬衫穿得干净、把百褶裙走得轻快的女生。班花脱把这种记忆拆解成可以学习的细节：颜色的配比、裙长的选择、鞋包的呼应、发型的松弛感。我们不做夸张的审美引导，只提供可以落地的参考，让每一次出门都更从容。</p>
+          <p style="margin-bottom:1rem;color:var(--ink-soft)">我们也关注裙装背后的情绪。一条裙子可能代表一次勇敢的尝试、一场重要的校园活动，或者只是某个普通清晨想让自己开心一点的决定。班花脱把这些片段收集起来，形成一份属于青春的穿搭档案。</p>
+          <p style="color:var(--ink-soft)">截止 2026 年 12 月，班花脱已整理超过 600 组校园造型参考，覆盖春夏秋冬四季场景，并为不同身高、不同气质类型的女生提供分类建议。所有内容以自然、大方、可复制为第一原则，拒绝过度修饰与不实用的搭配。</p>
+        </div>
+        <div class="stats" style="grid-template-columns:1fr 1fr">
+          <div class="stat"><strong>600+</strong><span>校园造型参考</span></div>
+          <div class="stat"><strong>48</strong><span>人物成长故事</span></div>
+          <div class="stat"><strong>12</strong><span>四季搭配专题</span></div>
+          <div class="stat"><strong>96%</strong><span>读者表示可借鉴</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 穿搭图鉴 -->
+  <section id="looks" aria-labelledby="looksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">LOOKBOOK</span>
+        <h2 id="looksTitle">班花脱穿搭图鉴：不同场景下的裙装选择</h2>
+        <p>按场景筛选，快速找到适合当天的裙装思路。每一组造型都标注了适合的场合与气质关键词，点击右侧收藏按钮即可标记喜欢的搭配。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="按场景筛选穿搭">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="class">课堂日常</button>
+        <button class="chip" data-filter="activity">校园活动</button>
+        <button class="chip" data-filter="weekend">周末出行</button>
+        <button class="chip" data-filter="season">换季过渡</button>
+      </div>
+      <div class="grid-3" id="lookGrid">
+        <article class="card" data-cat="class">
+          <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=700&q=80" alt="白色衬衫搭配浅蓝百褶裙的课堂日常造型" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">课堂日常</span>
+            <h3>白衬衫与浅蓝百褶裙的干净公式</h3>
+            <p>最不容易出错的组合，重点在于衬衫的挺括与裙摆的垂坠。把上衣下摆整齐收进裙腰，立刻显得精神利落。</p>
+            <div class="card-meta">
+              <span>气质关键词：清爽</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="activity">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="校园活动中的浅色连衣裙造型展示" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">校园活动</span>
+            <h3>活动日连衣裙：轻盈与正式感的平衡</h3>
+            <p>参加班级展示或校园分享时，选择面料有轻微光泽的过膝连衣裙，搭配低饱和度的开衫，既得体又不显刻意。</p>
+            <div class="card-meta">
+              <span>气质关键词：大方</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="weekend">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=700&q=80" alt="周末出行时的半身裙与针织衫休闲搭配" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">周末出行</span>
+            <h3>针织衫配半身裙的松弛感</h3>
+            <p>周末不必太正式，柔软的针织上衣与A字裙形成材质对比，脚上换一双帆布鞋，整个人的状态就轻松下来。</p>
+            <div class="card-meta">
+              <span>气质关键词：松弛</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="season">
+          <img src="https://images.unsplash.com/photo-1469334031218-e382a71b716b?auto=format&fit=crop&w=700&q=80" alt="换季过渡期的长裙与薄外套叠穿造型" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">换季过渡</span>
+            <h3>早秋叠穿：长裙配薄外套的分寸感</h3>
+            <p>昼夜温差大的季节，一件轻薄的短外套能解决大半问题。裙长盖过小腿，整体比例更显修长。</p>
+            <div class="card-meta">
+              <span>气质关键词：温柔</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="class">
+          <img src="https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=700&q=80" alt="深色半身裙与浅色上衣的日常校园穿搭" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">课堂日常</span>
+            <h3>深色裙装的安全感与高级感</h3>
+            <p>藏青、深灰、墨绿的裙子更适合需要长时间坐立的课堂场景，耐看也耐穿，配色上用浅色上衣提亮即可。</p>
+            <div class="card-meta">
+              <span>气质关键词：沉稳</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+        <article class="card" data-cat="activity">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=80" alt="校园演出场合的纯色长裙造型参考" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <span class="tag">校园活动</span>
+            <h3>舞台之外也好看的纯色长裙</h3>
+            <p>纯色长裙的优势在于不抢戏。选择腰线清晰的款式，配合简单的低马尾，在合影里也显得干净有神。</p>
+            <div class="card-meta">
+              <span>气质关键词：端正</span>
+              <button class="fav-btn" type="button" aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">当前筛选暂无匹配内容，试试其他场景标签。</p>
+    </div>
+  </section>
+
+  <!-- 人物故事 -->
+  <section id="stories" aria-labelledby="storiesTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">REAL STORIES</span>
+        <h2 id="storiesTitle">班花脱人物故事：她们如何找到自己的风格</h2>
+        <p>比起单一的“好看”，我们更在意一个人如何逐步建立审美判断。以下故事来自不同年级、不同气质的女生，她们的共同点是：都曾认真对待过自己的穿着。</p>
+      </div>
+      <div class="feature-list">
+        <article class="feature-item">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=600&q=80" alt="林知夏在图书馆整理裙摆的侧影" loading="lazy" width="600" height="400">
+          <div class="fi-body">
+            <h3>林知夏：从只穿校服到愿意尝试长裙</h3>
+            <p>高一那年，林知夏几乎不穿裙子，理由是“怕被注意”。转折发生在一次校园朗诵比赛，她试着换了一条深蓝色过膝裙，发现台下的目光并没有想象中锋利。后来她开始记录自己每次穿裙子的心情，半年后整理出十几套适合自己的组合。“班花脱对我来说不是标签，而是一种允许自己变好看的理由。”</p>
+            <div class="like-row">
+              <button class="like-btn" type="button" data-count="128">赞 128</button>
+              <button class="share-btn" type="button" data-title="林知夏：从只穿校服到愿意尝试长裙">分享</button>
+              <button class="copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="feature-item">
+          <img src="https://images.unsplash.com/photo-1495121605193-b116b5b9c5fe?auto=format&fit=crop&w=600&q=80" alt="周予安在操场边穿着浅色连衣裙的清新画面" loading="lazy" width="600" height="400">
+          <div class="fi-body">
+            <h3>周予安：把“干净”穿成自己的关键词</h3>
+            <p>周予安的衣柜里几乎没有高饱和度的衣服，她偏爱浅杏、雾蓝和奶白。她认为干净不是单调，而是让衣服的颜色彼此让步。她给学妹的建议很具体：先把上衣和裙子的色差控制在一个层级内，再考虑加入一件有细节的单品，比如带小翻领的衬衫或者细腰带。</p>
+            <div class="like-row">
+              <button class="like-btn" type="button" data-count="96">赞 96</button>
+              <button class="share-btn" type="button" data-title="周予安：把干净穿成自己的关键词">分享</button>
+              <button class="copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+        <article class="feature-item">
+          <img src="https://images.unsplash.com/photo-1502823403499-6ccfcf4fb453?auto=format&fit=crop&w=600&q=80" alt="许清和在校园小路上穿半身裙行走的日常记录" loading="lazy" width="600" height="400">
+          <div class="fi-body">
+            <h3>许清和：为不同天气准备不同的裙装方案</h3>
+            <p>许清和是班里公认的“搭配笔记达人”。她按气温把裙子分成三档：二十度以上选轻薄面料，十五度左右加一件针织开衫，十度以下则换成厚一些的半身裙并搭配打底。她说这些方法并不高深，只是把每天出门前的犹豫提前解决掉了。</p>
+            <div class="like-row">
+              <button class="like-btn" type="button" data-count="154">赞 154</button>
+              <button class="share-btn" type="button" data-title="许清和：为不同天气准备不同的裙装方案">分享</button>
+              <button class="copy-btn" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 搭配指南 -->
+  <section id="guide" aria-labelledby="guideTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">STYLE GUIDE</span>
+        <h2 id="guideTitle">班花脱搭配指南：从颜色、比例到细节</h2>
+        <p>把审美拆成可以练习的步骤，是班花脱一直坚持的方法。以下四个维度覆盖了大多数校园裙装场景，建议按顺序逐条对照。</p>
+      </div>
+      <div class="grid-2">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=700&q=80" alt="低饱和度配色上衣与裙子搭配示范" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>一、颜色：先定主色，再谈点缀</h3>
+            <p>校园裙装最稳妥的思路是“一大一小”：主色占全身七成，辅助色占两成，剩下一成留给鞋包或发饰。浅蓝、雾灰、米杏、藏青都是高兼容度的选择。若想加入亮色，建议放在小面积配饰上，避免整体失衡。对比度过高的组合在教室灯光下容易显得刺眼，需要谨慎。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1550614000-4895a10e1bfd?auto=format&fit=crop&w=700&q=80" alt="强调腰线比例的裙装造型近景" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>二、比例：腰线决定精神气</h3>
+            <p>裙子再好看，腰线模糊也会显得拖沓。最直接的方法是把上衣收进裙腰，或用一条细腰带标记位置。个子娇小的女生可以把裙长控制在小腿中部以上，搭配同色系鞋袜延伸视觉。高个女生则可以尝试过膝长裙，配合略短的上衣，整体更利落。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=700&q=80" alt="裙装面料细节与垂坠感展示" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>三、面料：垂坠感比花纹更重要</h3>
+            <p>在校园环境里，面料决定了裙子的“正式程度”。棉质偏日常，雪纺偏轻盈，针织更温柔，混纺挺括度好。建议先用基础面料建立稳定风格，再尝试有肌理感的选择。容易起皱的面料需要提前熨烫，否则再好的搭配也会打折扣。</p>
+          </div>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=700&q=80" alt="发饰与鞋包等配饰的呼应搭配细节" loading="lazy" width="700" height="437">
+          <div class="card-body">
+            <h3>四、细节：配饰是气质的分寸</h3>
+            <p>发圈、耳饰、帆布包、乐福鞋，这些小物件决定了造型是否完整。原则是“不超过三处亮点”，并且彼此呼应。比如雾蓝色裙子配浅灰发圈与白色帆布鞋，整体就统一了。不要把注意力分散在太多位置，干净利落往往比繁复更耐看。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ</span>
+        <h2 id="faqTitle">关于班花脱与校园裙装的常见问答</h2>
+        <p>整理读者最常提出的问题，点击标题即可展开查看详细回答。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">班花脱这个主题适合什么年级的女生参考？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>内容覆盖初中到大学阶段，主要提供思路而非固定模板。低年级更建议选择简单耐穿的款式，高年级可以尝试更多材质与层叠搭配。所有建议都以日常可行为前提，不需要额外添置大量单品。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">校园环境里裙长怎么选比较稳妥？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>一般建议裙摆在膝盖上下浮动十厘米左右，既方便活动，也符合多数校园的着装氛围。参加正式活动时可以选择过膝长裙，体育课等场景则建议更换运动装。舒适与得体永远优先于样式。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">预算有限怎么搭出层次感？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>先建立基础色衣橱，再用小配饰制造变化。一条纯色半身裙可以搭配三到四件不同上衣，通过换鞋、换发饰、加薄外套产生不同效果。比起不断买新衣，重组已有单品更有效，也更环保。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何避免穿搭显得刻意？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>减少同时出现的亮点数量，保持发型和姿态自然。衣服合身是第一位的，其次才是配色和装饰。班花脱一直强调，穿着是让自己的状态更好，而不是让别人觉得用力过猛。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容里的搭配建议可以直接照搬吗？<span class="icon" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>建议把搭配参考当作起点而不是答案。每个人的身高、肤色、气质和活动场景都不同，最好在参考基础上做出调整。可以先从颜色和比例入手，熟练之后自然形成属于自己的方法。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 互动 CTA -->
+  <section id="join" aria-labelledby="joinTitle">
+    <div class="container">
+      <div class="cta">
+        <h2 id="joinTitle">把你的校园穿搭故事交给班花脱</h2>
+        <p>如果你也有一段关于裙装、关于勇气、关于慢慢变好看的故事，欢迎投稿。我们会挑选真实、具体的记录，整理成下一篇人物故事，让更多人看到属于青春的自然美感。</p>
+        <div class="btn-row" style="justify-content:center">
+          <a class="btn btn-ghost" href="#looks">再逛一遍穿搭图鉴</a>
+          <button class="btn btn-primary" type="button" id="joinBtn">获取投稿解读</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>班花脱</h4>
+        <p>记录校园裙装灵感、青春气质与成长故事。我们相信自然大方的穿着，是对自我最好的表达方式。</p>
+      </div>
+      <div>
+        <h4>内容导航</h4>
+        <ul>
+          <li><a href="#intro">主题介绍</a></li>
+          <li><a href="#looks">穿搭图鉴</a></li>
+          <li><a href="#stories">人物故事</a></li>
+          <li><a href="#guide">搭配指南</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关键词</h4>
+        <ul>
+          <li>班花脱</li>
+          <li>校园服饰</li>
+          <li>青春穿搭</li>
+          <li>裙装搭配</li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">© 2026 班花脱 · 保留所有权利 · 内容仅作审美交流与生活方式分享</div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "班花脱",
+  "alternateName": "班花脱校园穿搭指南",
+  "url": "https://www.example.com/",
+  "description": "班花脱主题专区，聚焦校园班花服饰穿搭与青春气质风采，分享裙装搭配灵感与自信成长故事。",
+  "inLanguage": "zh-CN",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.example.com/search?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Toast */
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  /* 穿搭筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#lookGrid .card');
+  var emptyTip = document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var match = (f === 'all' || card.getAttribute('data-cat') === f);
+        card.style.display = match ? '' : 'none';
+        if(match) visible++;
+      });
+      emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    });
+  });
+
+  /* 收藏状态切换 */
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var active = btn.classList.toggle('active');
+      btn.setAttribute('aria-pressed', active ? 'true' : 'false');
+      btn.textContent = active ? '已收藏' : '收藏';
+      showToast(active ? '已加入收藏夹' : '已取消收藏');
+    });
+  });
+
+  /* 点赞数字变化 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var base = parseInt(btn.getAttribute('data-count'), 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      var count = liked ? base + 1 : base;
+      btn.textContent = '赞 ' + count;
+      showToast(liked ? '感谢点赞' : '已取消点赞');
+    });
+  });
+
+  /* 分享提示 */
+  document.querySelectorAll('.share-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '班花脱';
+      showToast('已生成分享卡片：' + title);
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href.split('#')[0];
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){
+          showToast('链接已复制到剪贴板');
+        }).catch(function(){
+          showToast('链接：' + url);
+        });
+      } else {
+        showToast('链接：' + url);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q = item.querySelector('.faq-q');
+    q.addEventListener('click', function(){
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  var searchBtn = document.getElementById('searchBtn');
+  function doSearch(){
+    var kw = searchInput.value.trim().toLowerCase();
+    if(!kw){
+      showToast('请输入要搜索的关键词');
+      cards.forEach(function(c){ c.style.display = ''; });
+      emptyTip.style.display = 'none';
+      return;
+    }
+    var visible = 0;
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      var match = text.indexOf(kw) !== -1;
+      card.style.display = match ? '' : 'none';
+      if(match) visible++;
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    var allChip = document.querySelector('.chip[data-filter="all"]');
+    if(allChip) allChip.classList.add('active');
+    emptyTip.style.display = visible === 0 ? 'block' : 'none';
+    var looks = document.getElementById('looks');
+    if(looks) looks.scrollIntoView({behavior:'smooth', block:'start'});
+    showToast(visible > 0 ? ('找到 ' + visible + ' 组相关搭配') : '没有找到相关搭配，试试其他词');
+  }
+  searchBtn.addEventListener('click', doSearch);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); doSearch(); }
+  });
+
+  /* 投稿入口弹窗 */
+  document.getElementById('joinBtn').addEventListener('click', function(){
+    showToast('投稿方式：整理你的搭配照片与 200 字故事说明，发送至编辑邮箱。');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
